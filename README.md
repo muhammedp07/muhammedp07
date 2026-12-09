@@ -34,6 +34,6 @@
 </p></h2>
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=muhammedp07&show_icons=true&locale=en&layout=compact" alt="muhammedp07" /></p>
-<p><img align="center" src="https://tryhackme-badges.s3.amazonaws.com/P47N.png" alt="TryHackMe"></p>
+<p><img align="center" src="https://cdn-images.tryhackme.com/public-profile/P47N/badge-dark-2c263c349eea.png" alt="P47N's TryHackMe badge."></p>
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=muhammedp07&show_icons=true&locale=en" alt="muhammedp07" /></p>
 <p><img align="left" src="https://github-readme-streak-stats.herokuapp.com/?user=muhammedp07" alt="muhammedp07" /></p>
