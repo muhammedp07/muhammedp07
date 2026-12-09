@@ -9,7 +9,7 @@
 
 - 🔭 I’m currently working on **making myself better than yesterday**
 
-- 🌱 I’m currently learning **threat analysis, Penetration testing and Vulnerability assesment**
+- 🌱 I’m currently learning **AI Security, threat analysis, Penetration testing and Vulnerability assesment**
 
 - 🎭 I’m looking to collaborate on **anything, (literally anything!)**
 
