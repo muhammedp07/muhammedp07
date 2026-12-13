@@ -6,7 +6,7 @@
   <a href="https://tryhackme.com/p/P47N"><img src="https://img.shields.io/badge/TryHackMe-P47N-212C42?style=flat&logo=tryhackme&logoColor=white" alt="TryHackMe"/></a>
 </p>
 
-I build full-stack applications and I know how to break them, which makes them better. My work covers web development, data pipelines, AI/LLM security and hands-on penetration testing.
+I build full-stack applications and I know how to break them, which makes them better. My work covers soft/web development, data pipelines, AI/LLM security and hands-on penetration testing.
 
 ## 🔭 What I'm up to
 - Building and improving **AI Shield**, a security layer for LLM applications
