@@ -1,4 +1,4 @@
-![6658537-ezgif com-crop](https://github.com/muhammedp07/muhammedp07/assets/52874173/14e33f7c-bcfa-42af-a5d5-c6c91c0bbd3c)
+
 <p align="center">
   <img src="https://github.com/muhammedp07/muhammedp07/assets/52874173/14e33f7c-bcfa-42af-a5d5-c6c91c0bbd3c" alt="Cyberpunk banner" width="600"/>
 </p>
@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammedpatel007/"><img src="https://img.shields.io/badge/LinkedIn-muhammedpatel007-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://tryhackme.com/p/P47N"><img src="https://img.shields.io/badge/TryHackMe-P47N-212C42?style=flat&logo=tryhackme&logoColor=white" alt="TryHackMe"/></a>
+   <img src="https://komarev.com/ghpvc/?username=muhammedp07&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
 </p>
 
 I build full-stack applications and I know how to break them, which makes them better. My work covers web development, data pipelines, AI/LLM security and hands-on penetration testing.
