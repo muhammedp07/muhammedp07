@@ -22,10 +22,10 @@ I build full-stack applications and I know how to break them, which makes them b
 | Project | What it is | Tech |
 |---|---|---|
 | [AI Shield](https://github.com/muhammedp07/AiShield) | Full-stack security layer that analyzes requests to LLMs, detects prompt injection and jailbreaks, and scores risk on a live dashboard | Python, FastAPI, React, Docker |
+| [ReconX](https://github.com/muhammedp07/ReconX) | Automated reconnaissance framework with subdomain enumeration, OSINT, Shodan integration, and HTML/PDF reports | Python, asyncio, aiohttp |
 | [Link Intelligence Web Service](https://github.com/muhammedp07/plscanner) | REST service that classifies URLs using external APIs, deployed on AWS | Flask, AWS EC2, Nginx, Gunicorn |
 | [Bird Stories of NL](https://github.com/muhammedp07/Birds-of-NewFoundland) | Data pipeline, rarity scoring, and interactive dashboard exploring bird sightings across Newfoundland and Labrador | pandas, Plotly, Dash |
 | [Vulnerability Management System](https://github.com/muhammedp07/vulnerability-management-system) | Automated scanning, CVSS risk scoring, and reporting | Python, Nmap, SQLite |
-| [ReconX](https://github.com/muhammedp07/ReconX) | Automated reconnaissance framework with subdomain enumeration, OSINT, Shodan integration, and HTML/PDF reports | Python, asyncio, aiohttp |
 
 ## 🛠️ Tech
 **Full-stack:** Python · JavaScript · Node.js · React · FastAPI · Flask · REST APIs · PostgreSQL · SQL  
