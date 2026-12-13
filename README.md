@@ -13,7 +13,7 @@
 I build full-stack applications and I know how to break them, which makes them better. My work covers web development, data pipelines, AI/LLM security and hands-on penetration testing.
 
 ## 🔭 What I'm up to
-- Building and improving **AI Shield**, a security layer for LLM applications
+- Building and improving **AI Shield** and **ReconX**, a security layer for LLM applications and Reconnaissance tool 
 - Learning: AI/LLM security, Active Directory attack and detection, cloud security
 - Experimenting with running open-weight LLMs locally and studying how safety guardrails work and how they can fail, which feeds back into AI Shield
 - Co-running **YYTSec**, a cybersecurity community for Newfoundland and Labrador
