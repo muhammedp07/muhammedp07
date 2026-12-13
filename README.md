@@ -15,6 +15,7 @@ I build full-stack applications and I know how to break them, which makes them b
 ## 🔭 What I'm up to
 - Building and improving **AI Shield**, a security layer for LLM applications
 - Learning: AI/LLM security, Active Directory attack and detection, cloud security
+- Experimenting with running open-weight LLMs locally and studying how safety guardrails work and how they can fail, which feeds back into AI Shield
 - Co-running **YYTSec**, a cybersecurity community for Newfoundland and Labrador
 
 ## 🚀 Featured projects
