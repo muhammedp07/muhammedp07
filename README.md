@@ -29,8 +29,10 @@ I build full-stack applications and I know how to break them, which makes them b
 
 ## 🛠️ Tech
 **Full-stack:** Python · JavaScript · Node.js · React · FastAPI · Flask · REST APIs · PostgreSQL · SQL  
-**Cloud & DevOps:** AWS · Docker · Git/GitHub · CI/CD · Linux  
-**Security:** Burp Suite · Nmap · Metasploit · Wireshark · Nessus · Kali Linux · pfSense · Suricata
+**Offensive security:** Kali Linux · Nmap · Burp Suite · Metasploit · sqlmap · OWASP ZAP · Hydra · John the Ripper · Hashcat · Nikto · ffuf · Gobuster · Wireshark  
+**Active Directory & reverse engineering:** BloodHound · Impacket · NetExec · Ghidra  
+**Defensive & SOC:** Splunk (SIEM dashboards) · ELK · Suricata (IDS/IPS) · pfSense · Nessus (vulnerability scanning)  
+**Cloud security:** AWS IAM · CloudTrail · GuardDuty · Security Hub
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,react,nodejs,fastapi,flask,postgres,docker,aws,git,linux,bash,java" alt="Tech icons"/>
@@ -38,8 +40,15 @@ I build full-stack applications and I know how to break them, which makes them b
 
 ## 🏆 Security highlights
 - Found a **critical (CVSS 9.8) blind SQL injection** in a production app through a bug bounty program and disclosed it responsibly
-- **1st place**, MUN IEEE CTF · Top 3 nationally · Top 2% on TryHackMe
-- Certified Ethical Hacker · TryHackMe Jr Penetration Tester
+- **1st place**, MUN IEEE CTF · Participated in International CTFs like Defcon, Google CTF and more (Top 3 nationally, India) · Top 2% on TryHackMe
+ 
+## 📜 Certifications
+- **Certified Ethical Hacker (CEH)** · Techlabs, Gujarat University (Feb 2020)
+- **Jr Penetration Tester** · TryHackMe (Oct 2024)
+- **Skills For Hire Atlantic: Cybersecurity Program** · Digital Nova Scotia (Nov 2025)
+- **LFC108: Cybersecurity Essentials** · The Linux Foundation (Apr 2024)
+- **Apache Spark with Scala: Hands on with Big Data** · Certificate of Completion
+- *In progress:* CompTIA Security+ · eJPT and OSCP (course completed, exams pending)
 
 <p align="center">
   <img src="https://cdn-images.tryhackme.com/public-profile/P47N/badge-dark-2c263c349eea.png" alt="P47N's TryHackMe badge." width="400"/>
